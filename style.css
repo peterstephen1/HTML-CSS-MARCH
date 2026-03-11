@@ -1,0 +1,49 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    padding:20px;
+    line-height: 1.5rem;
+}
+
+main{
+    margin-top: 25px;
+}
+
+
+header, footer{
+    background-color: lightseagreen;
+}
+
+
+header h2{
+    color: red;
+}
+
+#hero-section{
+    background-color: yellow;
+}
+
+.hd-ft{
+    height: 150px;
+    border: 3px dashed blue;
+    padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
